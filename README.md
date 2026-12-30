@@ -8,8 +8,9 @@ The goal is to develop a text classification model that can automatically predic
 
 The project includes data analysis, preprocessing, model comparison, final model training, and prediction testing.
 
-## Projet Structure
+## Project Structure
 
+```
 product-category-classification/
 │
 ├── data/
@@ -19,9 +20,11 @@ product-category-classification/
 │   └── product_category_analysis.ipynb
 │
 ├── src/
-│   └── train_model.py
+│   ├── train_model.py
 │   └── test_model.py
+│
 └── README.md
+```
 
 ## Methodology
 
